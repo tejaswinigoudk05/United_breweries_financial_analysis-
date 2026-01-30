@@ -13,7 +13,7 @@ This project is a financial analysis and valuation model for **United Breweries 
 - Microsoft Excel (for modeling and analysis)
 - Data sourced from:
   - United Breweries Investor Relations and Annual Reports
-  - Other reliable public finance data sources (Moneycontrol.)
+  - Other reliable public finance data sources (Moneycontro.com,investing.com)
 
 ## 📁 File Description
 - `unitedbreweries.xlsx` → Main financial model file
